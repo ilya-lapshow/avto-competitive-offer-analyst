@@ -1,7 +1,7 @@
 {
   "id": "AS45-473E1491DA9A930CFF8F",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Исследователь рыночных предложений",
   "agent": "avto-competitive-offer-analyst",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "daf046015439332308c141e8a69f67a05792ecfb19ac2fbcb5d0051f189c504c"
+  "licensee": "public",
+  "terms_sha256": "07215595853ada4ded26687f5ec49ed6b387c9844e336b4ece1de318d48f172d",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

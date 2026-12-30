@@ -1,7 +1,7 @@
 ---
 name: avto-competitive-offer-analyst
 description: "Выявляй проверяемые различия предложений и возможности для проверки собственного позиционирования."
-license: "AutoStudio.io | AS45-473E1491DA9A930CFF8F | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-473E1491DA9A930CFF8F | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Исследователь рыночных предложений
 Выявляй проверяемые различия предложений и возможности для проверки собственного позиционирования.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-473E1491DA9A930CFF8F | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-473E1491DA9A930CFF8F · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
